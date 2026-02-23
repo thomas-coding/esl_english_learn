@@ -1,0 +1,20 @@
+lesson_id: L0001
+phase: P0_diagnostic
+duration_minutes: 30
+teacher_prep_status: pending
+learner_ready: pending
+objectives:
+  - Build baseline listening profile.
+  - Build baseline reading profile.
+  - Start first high-frequency vocab and chunk list.
+  - Confirm American English lexical preference baseline.
+materials:
+  listening_material_id: ""
+  reading_material_id: ""
+  vocab_set_id: ""
+in_class_assessment:
+  - dictation_keywords
+  - reading_detail_questions
+homework:
+  - ""
+notes: ""

@@ -1,0 +1,25 @@
+learner_id: learner_001
+name: user
+timezone: Asia/Shanghai
+target_country: US
+target_variant: en-US
+current_focus:
+  - listening
+  - reading
+deferred_focus:
+  - speaking
+  - writing
+baseline_estimate:
+  cefr_band: A2_plus_to_B1
+  reference: CET4_pass
+goal_definition:
+  - Handle daily US life conversations with high reliability.
+  - Understand common practical texts without major support.
+  - Improve comprehension for TV and short videos.
+constraints:
+  session_duration_minutes: 30
+  schedule_type: flexible
+diagnostic_status:
+  completed: false
+  latest_lesson_id: ""
+notes: ""

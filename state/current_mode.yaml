@@ -1,0 +1,13 @@
+version: 1
+mode: idle
+mode_options:
+  - idle
+  - teacher
+  - learner
+mode_switch:
+  teacher_trigger_unicode: "\\u4f60\\u5b66\\u4e60"
+  learner_trigger_unicode: "\\u6211\\u5b66\\u4e60"
+last_transition_utc: ""
+active_lesson_id: ""
+last_updated_by: ""
+notes: ""
